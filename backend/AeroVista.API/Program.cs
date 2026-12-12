@@ -60,7 +60,7 @@ builder.Services.AddAuthorization();
 // 5. CORS for React (localhost:5173 or 3000)
 builder.Services.AddCors(o => o.AddPolicy("React", p =>
     p.WithOrigins("http://localhost:3000", "http://localhost:5173", "http://localhost:8080",
-        "http://127.0.0.1:8080", "https://aeroxvista.lovable.app/")
+        "http://127.0.0.1:8080", "https://skybound-seat-reservations.netlify.app/")
      .AllowAnyHeader().AllowAnyMethod().AllowCredentials()));
 
 builder.Services.AddControllers();
